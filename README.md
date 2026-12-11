@@ -33,7 +33,20 @@ claude mcp add --transport http everygenai https://everygenai.io/api/mcp
 
 Then run `/mcp` inside Claude Code and choose **Authenticate**.
 
+### Codex
+
+```bash
+codex mcp add everygenai --url https://everygenai.io/api/mcp
+codex mcp login everygenai
+codex mcp list
+```
+
+The Codex CLI, IDE extension and desktop app share this setup. Full guide:
+[everygenai.io/mcp/codex](https://everygenai.io/mcp/codex)
+
 More platforms will be listed here once they have been tested end to end.
+
+Developer reference: [everygenai.io/developers](https://everygenai.io/developers)
 
 ## Tools
 
