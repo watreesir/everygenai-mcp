@@ -25,6 +25,18 @@ Sign-in uses OAuth with your everygenai.io account. No API key is needed.
 3. Click **Connect** and sign in with your everygenai.io account.
 4. In a new chat, ask: *"Check my Everygen AI Studio balance."*
 
+### ChatGPT (web, Plus plan or higher)
+
+1. Turn on **Developer mode** in **Settings → Security and login**
+   (workspace accounts: **Settings → Apps → Advanced settings**).
+2. Open **Plugins**, choose **+ → Add custom MCP server**, name it
+   `Everygen AI Studio`, set sign-in to **OAuth**, paste the connector URL and
+   choose **Create**.
+3. Sign in with your everygenai.io account and choose **Allow**.
+4. In a new chat, type `@Everygen AI Studio` and ask it to check your balance.
+
+Full guide: [everygenai.io/mcp/chatgpt](https://everygenai.io/mcp/chatgpt)
+
 ### Claude Code
 
 ```bash
